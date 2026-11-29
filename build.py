@@ -34,7 +34,7 @@ WRITEUPS = {
     ),
     "keycloak-caep": (
         "writeup-keycloak-caep.md",
-        "Three reports to one vendor inside two weeks",
+        "Three security reports to Keycloak: one fixed as a bug, one reclassified as an enhancement, one handled as hardening, and what separated them",
     ),
 }
 
